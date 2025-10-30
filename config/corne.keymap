@@ -29,6 +29,12 @@
             bindings = <&mo 0>;
             key-positions = <36 37 40 41>;
         };
+
+        change_language {
+            bindings = <&kp GLOBE>;
+            key-positions = <38 39>;
+            layers = <3>;
+        };
     };
 
     macros {
